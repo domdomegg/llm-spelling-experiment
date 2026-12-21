@@ -36,6 +36,6 @@
     "axios": "^1.20.0",
     "p-limit": "^3.1.0",
     "p-retry": "^4.6.2",
-    "papaparse": "^5.5.2"
+    "papaparse": "^5.7.1"
   }
 }
